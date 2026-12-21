@@ -63,6 +63,42 @@ featured:
 
 more:
   - title:
+      en: "Battery storage arbitrage"
+      tr: "Batarya depolama arbitrajı"
+    url: "https://github.com/YsK-dev/battery-arbitrage"
+    text:
+      en: "Plans when a grid battery should charge and sell on the German day-ahead power market. Each day's plan is fixed before the auction, without knowing that day's prices. The optimiser with a price forecast from public data earns 69,600 EUR per MW per year, 93.8% of what perfect knowledge of prices would earn, on 2025-2026 data."
+      tr: "Bir şebeke bataryasının Almanya gün öncesi elektrik piyasasında ne zaman şarj olup satacağını planlar. Her günün planı, o günün fiyatları bilinmeden mezat öncesinde kesinleşir. Halka açık verilerden fiyat tahmini yapan modelle optimiser, 2025-2026 verisinde yılda MW başına 69.600 avro kazanıyor; bu, fiyatları tam bilmenin getirisinin %93,8'i."
+    tech: ["PuLP", "scikit-learn", "pandas"]
+
+  - title:
+      en: "Turkish electricity regulation assistant"
+      tr: "Türkçe elektrik mevzuatı asistanı"
+    url: "https://github.com/YsK-dev/enerji-mevzuat-rag"
+    text:
+      en: "Answers questions about Turkish electricity-market law and cites the article it relies on. Search is built and measured on 30 questions: meaning-based search puts the right article first for 50.0% of them (63.3% in the top three). Writing the answer with a local model is next."
+      tr: "Türkçe elektrik piyasası mevzuatı hakkındaki soruları yanıtlar ve dayandığı maddeyi gösterir. Arama kısmı hazır ve 30 soruda ölçüldü: anlam benzerliğiyle arama, doğru maddeyi ilk sonuçta %50,0 oranında (ilk üç sonuçta %63,3) buluyor. Sırada yerel bir modelle cevap yazmak var."
+    tech: ["sentence-transformers", "BM25"]
+
+  - title:
+      en: "Solar panel defect detection"
+      tr: "Güneş paneli arıza tespiti"
+    url: "https://github.com/YsK-dev/solar-thermal-defects"
+    text:
+      en: "Finds defects in solar panels from infrared images. A small CNN sorts 40 by 24 pixel images into 12 states (normal and 11 defect types). On 3,003 test images it gets 81.4% right (macro F1 0.650), catches 87.8% of defective modules with 2.1% false alarms. Logistic regression on pixels gets 60.1%."
+      tr: "Kızılötesi görüntülerden güneş panellerindeki arızaları bulur. Küçük bir CNN, 40x24 piksellik görüntüleri 12 duruma ayırır (normal ve 11 arıza türü). 3.003 test görüntüsünde %81,4 doğru buluyor (makro F1 0,650: sınıfların eşit ağırlıklı ortalaması); arızalı modüllerin %87,8'ini yakalıyor, normal modüllerin %2,1'inde yanlış alarm veriyor. Piksellerden lojistik regresyonla doğruluk %60,1."
+    tech: ["PyTorch", "scikit-learn"]
+
+  - title:
+      en: "Wind turbine fault detection"
+      tr: "Rüzgar türbesi arıza tespiti"
+    url: "https://github.com/YsK-dev/wind-turbine-fault-detection"
+    text:
+      en: "Looks for unusual behaviour in 10-minute sensor data of a wind turbine. Two detectors are trained on a year of normal operation and tested on 22 labelled events of one wind farm. The normal-behaviour model flags 9 of 12 fault events but also 4 of 10 normal events. Counting only alarms during normal operation, 1 of 12 fault events is caught (15 days ahead) and 4 of 10 normal events are flagged. Turbine status alone separates the fault and normal events, so the repo reports the useful numbers plainly."
+      tr: "Rüzgar türbesinin 10 dakikalık sensör verisinde olağandışı davranışı arar. İki dedektör bir yıllık normal çalışmayla eğitilip bir rüzgar santralinin 22 etiketli olayında denenir. Normal davranış modeli 12 arıza olayının 9'unu, 10 normal olayın 4'ünü alarmla işaretliyor. Yalnızca normal çalışma sırasındaki alarmlara bakınca 12 arıza olayının 1'i (15 gün önceden) yakalanıyor; 10 normal olayın 4'ünde alarm var. Türbin durumu tek başına arıza ve normal olayları ayırdığı için proje, işe yarar sayıları açıkça yazıyor."
+    tech: ["scikit-learn", "pandas"]
+
+  - title:
       en: "Turkish news assistant"
       tr: "Türkçe haber asistanı"
     url: "https://github.com/YsK-dev/AutoScraperNewsRss"
