@@ -12,6 +12,15 @@ featured:
     tech: ["FastAPI", "Ollama", "ChromaDB"]
 
   - title:
+      en: "Öz: a Turkish stemmer in Rust"
+      tr: "Öz: Rust ile Türkçe kök bulucu"
+    url: "https://github.com/oz-stemmer/oz"
+    text:
+      en: "Finds the stem of a Turkish word by removing its suffixes: \"kitaplardan\" gives \"kitap\". Measured on a fresh test set that was never used to choose any rule: 5,800 words from real Turkish sentences, with their dictionary forms. Öz finds the right stem for 82.7% of them; Snowball, the usual Turkish stemmer, for 45.9%. Its root list comes from openly licensed sources. It builds from source for Python, Node.js and WebAssembly."
+      tr: "Bir Türkçe kelimenin eklerini atarak kökünü bulur: \"kitaplardan\" kelimesi \"kitap\" verir. Hiçbir kural seçilirken kullanılmamış yeni bir test setinde ölçüldü: gerçek Türkçe cümlelerden, sözlük biçimleri işaretlenmiş 5.800 kelime. Öz kelimelerin %82,7'sinde doğru kökü buluyor, yaygın kullanılan kök bulucu Snowball ise %45,9'unda. Kök listesi açık lisanslı kaynaklardan hazırlandı. Python, Node.js ve WebAssembly için kaynak koddan derleniyor."
+    tech: ["Rust", "Tantivy", "WebAssembly"]
+
+  - title:
       en: "Multi-agent assistant"
       tr: "Çok ajanlı asistan"
     url: "https://github.com/YsK-dev/AgentsCase"
@@ -42,6 +51,9 @@ featured:
       en: "Collects recent news headlines about a stock and labels each one positive, negative or neutral with FinBERT. Measured on 2,388 labelled headlines: FinBERT reaches macro F1 0.668, a simple model trained on the same kind of text 0.761."
       tr: "Bir hisse hakkındaki son haber başlıklarını toplar, her birini FinBERT ile olumlu, olumsuz ya da nötr diye etiketler. 2.388 etiketli başlıkta ölçüldü: FinBERT 0,668 makro F1 puanı alıyor (üç etiketin ortalama başarısı); aynı tür başlıklarla eğitilen basit bir model ise 0,761 alıyor."
     tech: ["FastAPI", "React", "FinBERT"]
+    extra:
+      - label: { en: "Live demo", tr: "Canlı demo" }
+        url: "https://huggingface.co/spaces/YsK-dev/finance-sentiment"
 
   - title:
       en: "Datathon 2025"
