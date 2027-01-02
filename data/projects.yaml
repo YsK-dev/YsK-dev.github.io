@@ -12,6 +12,15 @@ featured:
     tech: ["FastAPI", "Ollama", "ChromaDB"]
 
   - title:
+      en: "Öz: a Turkish stemmer in Rust"
+      tr: "Öz: Rust ile Türkçe kök bulucu"
+    url: "https://github.com/oz-stemmer/oz"
+    text:
+      en: "Finds the stem of a Turkish word by removing its suffixes: \"kitaplardan\" gives \"kitap\". Measured on 17,895 words from Turkish sentences whose dictionary forms were marked by people: Öz finds the right stem for 85.8% of them; Snowball, the usual Turkish stemmer, for 50.7%. This set was also studied while choosing the last suffixes, so 85.8% may be a little high; a fresh test set comes next. Its root list comes from openly licensed sources. It builds from source for Python, Node.js and WebAssembly."
+      tr: "Bir Türkçe kelimenin eklerini atarak kökünü bulur: \"kitaplardan\" kelimesi \"kitap\" verir. Gerçek Türkçe cümlelerden alınan 17.895 kelimede ölçüldü. Bu kelimelerin sözlük biçimlerini insanlar tek tek işaretledi. Öz kelimelerin %85,8'inde doğru kökü buluyor, yaygın kullanılan kök bulucu Snowball ise %50,7'sinde. Son adımda eklenen ekler seçilirken bu setteki hatalara da bakıldı, bu yüzden %85,8 biraz yüksek olabilir. Sıradaki adım yeni bir test seti. Kök listesi açık lisanslı kaynaklardan hazırlandı. Python, Node.js ve WebAssembly için kaynak koddan derleniyor."
+    tech: ["Rust", "Tantivy", "WebAssembly"]
+
+  - title:
       en: "Multi-agent assistant"
       tr: "Çok ajanlı asistan"
     url: "https://github.com/YsK-dev/AgentsCase"
@@ -42,6 +51,9 @@ featured:
       en: "Collects recent news headlines about a stock and labels each one positive, negative or neutral with FinBERT. Measured on 2,388 labelled headlines: FinBERT reaches macro F1 0.668, a simple model trained on the same kind of text 0.761."
       tr: "Bir hisse hakkındaki son haber başlıklarını toplar, her birini FinBERT ile olumlu, olumsuz ya da nötr diye etiketler. 2.388 etiketli başlıkta ölçüldü: FinBERT 0,668 makro F1 puanı alıyor (üç etiketin ortalama başarısı); aynı tür başlıklarla eğitilen basit bir model ise 0,761 alıyor."
     tech: ["FastAPI", "React", "FinBERT"]
+    extra:
+      - label: { en: "Live demo", tr: "Canlı demo" }
+        url: "https://huggingface.co/spaces/YsK-dev/finance-sentiment"
 
   - title:
       en: "Datathon 2025"
