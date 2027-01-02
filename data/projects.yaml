@@ -16,8 +16,8 @@ featured:
       tr: "Öz: Rust ile Türkçe kök bulucu"
     url: "https://github.com/oz-stemmer/oz"
     text:
-      en: "Finds the stem of a Turkish word by removing its suffixes: \"kitaplardan\" gives \"kitap\". Measured on 17,895 words from Turkish sentences whose dictionary forms were marked by people: Öz finds the right stem for 85.8% of them; Snowball, the usual Turkish stemmer, for 50.7%. This set was also studied while choosing the last suffixes, so 85.8% may be a little high; a fresh test set comes next. Its root list comes from openly licensed sources. It builds from source for Python, Node.js and WebAssembly."
-      tr: "Bir Türkçe kelimenin eklerini atarak kökünü bulur: \"kitaplardan\" kelimesi \"kitap\" verir. Gerçek Türkçe cümlelerden alınan 17.895 kelimede ölçüldü. Bu kelimelerin sözlük biçimlerini insanlar tek tek işaretledi. Öz kelimelerin %85,8'inde doğru kökü buluyor, yaygın kullanılan kök bulucu Snowball ise %50,7'sinde. Son adımda eklenen ekler seçilirken bu setteki hatalara da bakıldı, bu yüzden %85,8 biraz yüksek olabilir. Sıradaki adım yeni bir test seti. Kök listesi açık lisanslı kaynaklardan hazırlandı. Python, Node.js ve WebAssembly için kaynak koddan derleniyor."
+      en: "Finds the stem of a Turkish word by removing its suffixes: \"kitaplardan\" gives \"kitap\". Measured on a fresh test set that was never used to choose any rule: 5,800 words from real Turkish sentences, with their dictionary forms. Öz finds the right stem for 82.7% of them; Snowball, the usual Turkish stemmer, for 45.9%. Its root list comes from openly licensed sources. It builds from source for Python, Node.js and WebAssembly."
+      tr: "Bir Türkçe kelimenin eklerini atarak kökünü bulur: \"kitaplardan\" kelimesi \"kitap\" verir. Hiçbir kural seçilirken kullanılmamış yeni bir test setinde ölçüldü: gerçek Türkçe cümlelerden, sözlük biçimleri işaretlenmiş 5.800 kelime. Öz kelimelerin %82,7'sinde doğru kökü buluyor, yaygın kullanılan kök bulucu Snowball ise %45,9'unda. Kök listesi açık lisanslı kaynaklardan hazırlandı. Python, Node.js ve WebAssembly için kaynak koddan derleniyor."
     tech: ["Rust", "Tantivy", "WebAssembly"]
 
   - title:
