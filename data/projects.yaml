@@ -21,6 +21,18 @@ featured:
     tech: ["Rust", "Tantivy", "WebAssembly"]
 
   - title:
+      en: "TurkWeb-Edu: a Turkish text filter for language models"
+      tr: "TurkWeb-Edu: dil modelleri için Türkçe metin filtresi"
+    url: "https://github.com/YsK-dev/turkweb-edu"
+    text:
+      en: "A Turkish counterpart of FineWeb-Edu, still in progress. A classifier scores each Turkish web text from 0 to 5 for how educational it is. The idea to test: keeping only the texts that score 3 or more gives a smaller and better training set for Turkish language models. The classifier and its labelled data (659,888 texts) are on Hugging Face. The Turkish benchmarks have run once: combined over 11 of them (0 is random guessing, 1 is a perfect score), Qwen2.5-0.5B scores 0.070 and an untrained copy -0.011. This only shows that the benchmarks can tell a trained model from an untrained one; it says nothing about the filter. The main experiment, which trains the same model on filtered and on unfiltered text of the same size, has not run yet."
+      tr: "FineWeb-Edu'nun Türkçe karşılığı; çalışma sürüyor. Küçük bir yapay zekâ modeli, her Türkçe web metnine ne kadar öğretici olduğuna göre 0 ile 5 arasında puan verir. Denenecek fikir şu: yalnızca 3 ve üstü puan alan metinler tutulursa, Türkçe dil modellerini eğitmek için daha küçük ama daha iyi bir veri seti elde edilir. Bu model ve puanlanmış 659.888 metinlik veri seti Hugging Face'te. Dil modellerini ölçen Türkçe testler bir kez çalıştırıldı. 11 testin ortak puanında 0 rastgele tahmin, 1 tam puan demektir. Qwen2.5-0.5B 0,070 aldı, aynı modelin hiç eğitilmemiş bir kopyası -0,011. Bu yalnızca testlerin eğitilmiş bir modeli eğitilmemiş olandan ayırt edebildiğini gösterir; filtre hakkında bir şey söylemez. Asıl deneyde aynı model bir kez filtrelenmiş, bir kez de aynı miktarda filtrelenmemiş metinle eğitilecek. Bu deney henüz yapılmadı."
+    tech: ["PyTorch", "Transformers", "Datasets"]
+    extra:
+      - label: { en: "Dataset", tr: "Veri seti" }
+        url: "https://huggingface.co/datasets/YsK-dev/TurkWeb-Edu-AnnotationsV3"
+
+  - title:
       en: "Multi-agent assistant"
       tr: "Çok ajanlı asistan"
     url: "https://github.com/YsK-dev/AgentsCase"
@@ -69,8 +81,8 @@ featured:
       tr: "Film öneri sistemi"
     url: "https://github.com/YsK-dev/Bigdata-ALS-Pyspark"
     text:
-      en: "Recommends movies from what similar users rated (ALS collaborative filtering), on Spark."
-      tr: "Benzer kullanıcıların verdiği puanlara bakarak film önerir (ALS yöntemi). Spark üzerinde çalışır."
+      en: "Predicts how a user would rate a movie they have not seen, from the ratings of users with similar taste (ALS collaborative filtering, on Spark). Measured on MovieLens 1M: the error (RMSE, in stars; lower is better) is 0.858 for ALS, 0.912 for a baseline that adjusts the average rating for each user and each movie, and 1.119 for always guessing the average."
+      tr: "Bir kullanıcının izlemediği bir filme kaç puan vereceğini, benzer zevkteki kullanıcıların puanlarından tahmin eder (ALS yöntemi, Spark üzerinde). MovieLens 1M verisinde ölçüldü. Hata yıldız cinsinden verilir (RMSE); küçük olması iyidir. ALS yönteminin hatası 0,858 yıldız. Ortalama puanı her kullanıcıya ve her filme göre düzelten basit bir yöntemin hatası 0,912. Her tahminde ortalama puanı vermenin hatası ise 1,119."
     tech: ["PySpark"]
 
 more:
